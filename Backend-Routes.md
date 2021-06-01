@@ -1,5 +1,3 @@
-## Backend Routes
-
 ### Journals
 * Create a journal
    * `POST /api/journals`
