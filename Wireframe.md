@@ -13,3 +13,7 @@
 ## Create Entry
 
 <a href="https://ibb.co/GTzmbKV"><img src="https://i.ibb.co/Hd5ZkWr/create-Journal.png" alt="create-Journal" border="0"></a>
+
+## Edit Entry
+
+<a href="https://ibb.co/QMKTXD7"><img src="https://i.ibb.co/bXKC7bj/edit-Entry.png" alt="edit-Entry" border="0"></a>
