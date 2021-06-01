@@ -21,7 +21,6 @@ This page displays a sign up form
 ### Home Page
 This page displays the user's journals
 * `GET /`
-* `POST /`
 
 ## `/journals/:id`
 ### Journal Page
