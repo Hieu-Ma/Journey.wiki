@@ -16,9 +16,9 @@ Journey is a website for journaling!
 * Users can update/edit journal titles.
 * Users can delete journals.
 
-
-## 5. Creating Entries
+## 4. Creating Entries
 * Users can create entries in a selected journal.
 * Users can read/view any entry in their selected journal.
 * Users can update/edit their entry.
+* Users can delete their entry.
 
