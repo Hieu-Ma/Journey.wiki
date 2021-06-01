@@ -4,12 +4,12 @@
 
 | Column Name     | Data Type  | Details               |
 |-----------------|------------|-----------------------|
-| id              | Integer    | Not Null, Primary Key |
-| email           | String     | Not Null              |
-| user_name       | String(15) | Not Null              |
-| hashed_password | String(15) | Not Null, Unique      |
-| created_at      | dateTime   | Not Null              |
-| updated_at      | dateTime   | Not Null              |
+| id              | Integer    | not null, primary key |
+| email           | String     | not null              |
+| user_name       | String(15) | not null              |
+| hashed_password | String(15) | not null, unique      |
+| created_at      | dateTime   | not null              |
+| updated_at      | dateTime   | not null              |
 
 ## `Journals`
 
