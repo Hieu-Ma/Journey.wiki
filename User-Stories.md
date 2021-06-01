@@ -33,3 +33,11 @@
           * So that I can easily log out to keep my information secure.
 
 ***
+
+# Journals
+* As a logged in user, I want to be able to create a journal, view a journal, and edit/delete a journal.
+   * When I am on the `/` page:
+      * I can create a new journal.
+      * I can view all of my journals.
+      * I can view a click on a specific journal to view it.
+   *
