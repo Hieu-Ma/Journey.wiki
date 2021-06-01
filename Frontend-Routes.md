@@ -5,10 +5,6 @@
 This page displays a log in form
 * `GET /login`
 
-## `/logout`
-### Logout
-* `POST /logout`
-
 ## `/sign-up`
 ### Sign up page
 This page displays a sign up form
