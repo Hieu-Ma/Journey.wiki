@@ -1,3 +1,11 @@
+## Login/Signup Page
+
+<a href="https://ibb.co/J7LWs6M"><img src="https://i.ibb.co/yyTmQvb/Login.png" alt="Login" border="0"></a>
+
 ## Home Page
 
 [![Animation60cca4d1b71f0c58.gif](https://s3.gifyu.com/images/Animation60cca4d1b71f0c58.gif)](https://gifyu.com/image/oTDS)
+
+## Selected Journal
+
+<a href="https://ibb.co/NNYFCpX"><img src="https://i.ibb.co/c8Ty3tP/journals.png" alt="journals" border="0"></a>
