@@ -4,8 +4,6 @@
 ### Log in page
 This page displays a log in form
 * `GET /login`
-* `POST /login`
-* `POST /demo-user`
 
 ## `/logout`
 ### Logout
@@ -15,7 +13,6 @@ This page displays a log in form
 ### Sign up page
 This page displays a sign up form
 * `GET /sign-up`
-* `POST /sign-up`
 
 ## `/`
 ### Home Page
