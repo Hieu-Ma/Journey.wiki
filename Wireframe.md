@@ -9,3 +9,7 @@
 ## Selected Journal
 
 <a href="https://ibb.co/NNYFCpX"><img src="https://i.ibb.co/c8Ty3tP/journals.png" alt="journals" border="0"></a>
+
+## Create Entry
+
+<a href="https://ibb.co/GTzmbKV"><img src="https://i.ibb.co/Hd5ZkWr/create-Journal.png" alt="create-Journal" border="0"></a>
