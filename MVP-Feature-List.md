@@ -22,3 +22,5 @@ Journey is a website for journaling!
 * Users can update/edit their entry.
 * Users can delete their entry.
 
+## Bonus Features
+* Choose Themes
